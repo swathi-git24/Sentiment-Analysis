@@ -37,7 +37,7 @@ This application leverages natural language processing (NLP) to automatically cl
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/ChaithanyaKasturi-20/Sentiment-Analysis.git
+   git clone https://github.com/swathi-git24/Sentiment-Analysis.git
    cd Sentiment-Analysis
    ```
 
@@ -113,7 +113,6 @@ Analyzes reviews for a given product URL.
 ## Supported Domains
 
 - Amazon (amazon.com, smile.amazon.com, etc.)
-- Flipkart (flipkart.com)
 
 ## Limitations
 
@@ -139,4 +138,4 @@ This project is open source and available under the MIT License.
 
 ## Author
 
-[ChaithanyaKasturi-20](https://github.com/ChaithanyaKasturi-20)
+[swathi-git24](https://github.com/swathi-git24/Sentiment-Analysis.git)
